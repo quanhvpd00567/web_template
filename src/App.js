@@ -1,7 +1,7 @@
 import React, { Component } from 'react';
 import logo from './logo.svg';
 import './App.css';
-import Input from './component/Input';
+import AnswerQuestion from './component/AnswerQuestion';
 
 class App extends Component {
   render() {
@@ -9,12 +9,9 @@ class App extends Component {
       <div className="App">
         <div className="App-header">
           <img src={logo} className="App-logo" alt="logo" />
-          <h2>Welcome to React</h2>
+          <h2>Welcome to the Question Answering App</h2>
         </div>
-        <p className="App-intro">
-          To get started, edit <code>src/App.js</code> and save to reload.
-        </p>
-        <Input class="classInput" id="idName" value="Hoang Van Quan" />
+        <AnswerQuestion />
       </div>
     );
   }

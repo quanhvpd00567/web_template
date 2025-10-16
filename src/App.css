@@ -22,3 +22,25 @@
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
+
+.answer-question-container {
+  margin-top: 20px;
+}
+
+.answer-question-container input {
+  padding: 10px;
+  font-size: 16px;
+  width: 300px;
+  margin-right: 10px;
+}
+
+.answer-question-container button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.answer-question-container div {
+  margin-top: 20px;
+  font-size: 18px;
+}
